@@ -1,0 +1,27 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Builds e compilados
+dist/
+build_tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de saída gerados pelo app
+ProcessamentoInventario.xlsx
+
+# Cache e temporários do sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
