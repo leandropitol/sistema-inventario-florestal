@@ -1,24 +1,8 @@
-import { useEffect, useState } from 'react';
+import { useTheme } from '../lib/theme';
 
-type Tema = 'claro' | 'escuro';
-
-function lerTemaAtual(): Tema {
-  const attr = document.documentElement.getAttribute('data-theme');
-  return attr === 'escuro' ? 'escuro' : 'claro';
-}
-
-/** Alterna entre tema claro/escuro, persistindo em localStorage (ver script anti-flash em index.html). */
+/** Alterna entre tema claro/escuro. Estado vem de ThemeProvider (lib/theme.tsx). */
 export default function ThemeToggle() {
-  const [tema, setTema] = useState<Tema>(lerTemaAtual);
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', tema);
-    try {
-      localStorage.setItem('tema', tema);
-    } catch {
-      /* localStorage indisponível — tudo bem, só não persiste */
-    }
-  }, [tema]);
+  const [tema, setTema] = useTheme();
 
   return (
     <button
