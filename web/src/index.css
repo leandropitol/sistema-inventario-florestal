@@ -117,6 +117,13 @@ body {
   border-radius: 0.9rem;
   box-shadow: var(--sombra);
 }
+a.card {
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+a.card:hover {
+  transform: translateY(-1px);
+  border-color: var(--verde-medio);
+}
 
 .btn {
   display: inline-flex;
@@ -253,6 +260,28 @@ table.tabela tbody tr:nth-child(even) {
   font-size: 0.72rem;
   opacity: 0.88;
   margin-top: 0.2rem;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+.nav-link[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--verde-escuro);
+  font-weight: 700;
 }
 
 .step-numero {
