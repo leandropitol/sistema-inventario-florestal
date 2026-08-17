@@ -1,0 +1,19 @@
+# Deploy estático do app web (web/) — sem Functions, sem banco de dados.
+# Todo o processamento roda no navegador do visitante.
+
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "web/dist"
+
+# O service worker não pode ficar em cache por muito tempo, senão o
+# navegador demora a pegar um novo deploy.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Cache-Control = "no-cache"
