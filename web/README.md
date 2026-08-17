@@ -1,5 +1,7 @@
 # Inventário Florestal Online
 
+🔗 **Ao vivo em: https://inventario-florestal.netlify.app**
+
 Versão web (pública, sem login) do [Processador de Inventário Florestal](../README.md)
 desktop. Mesmo pipeline matemático (DAP → hipsometria → taper → sortimentos),
 reescrito em TypeScript e rodando **inteiramente no navegador** — nenhum

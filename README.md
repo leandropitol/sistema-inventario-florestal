@@ -3,7 +3,8 @@
 Aplicativo Windows para processamento completo de inventário florestal de *Pinus* com cubagem rigorosa (método de Smalian via polinômio de taper de 5° grau).
 
 > 🌐 Também existe uma **versão web pública, sem login**, com o mesmo
-> pipeline de cálculo rodando inteiramente no navegador — veja
+> pipeline de cálculo rodando inteiramente no navegador:
+> **https://inventario-florestal.netlify.app** — código-fonte em
 > [`web/`](web/README.md).
 
 ## Funcionalidades
