@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2E7D32" />
+    <meta
+      name="description"
+      content="Processador de Inventário Florestal (Pinus) — DAP, hipsometria, taper e sortimentos, direto no navegador. Gratuito, sem cadastro."
+    />
+    <title>Inventário Florestal Online</title>
+    <!--
+      Anti-flash de tema: lê a preferência salva (ou o SO) e aplica
+      data-theme no <html> ANTES do primeiro paint, evitando o flash de
+      tema errado ao recarregar a página.
+    -->
+    <script>
+      (function () {
+        try {
+          var salvo = localStorage.getItem('tema');
+          var tema =
+            salvo === 'claro' || salvo === 'escuro'
+              ? salvo
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'escuro'
+                : 'claro';
+          document.documentElement.setAttribute('data-theme', tema);
+        } catch (e) {
+          /* localStorage indisponível — mantém o padrão do navegador */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -2,6 +2,10 @@
 
 Aplicativo Windows para processamento completo de inventário florestal de *Pinus* com cubagem rigorosa (método de Smalian via polinômio de taper de 5° grau).
 
+> 🌐 Também existe uma **versão web pública, sem login**, com o mesmo
+> pipeline de cálculo rodando inteiramente no navegador — veja
+> [`web/`](web/README.md).
+
 ## Funcionalidades
 
 - Importação de dados de campo via planilha Excel (DAP, altura, cubagens)
@@ -29,6 +33,8 @@ INVENTARIO_FLORESTAL/
 │   ├── processamento.py   # Cálculos: DAP, hipsometria, taper, sortimentos
 │   ├── exportar.py        # Exportação Excel e DOCX
 │   └── criar_template.py  # Gerador do template de entrada
+├── web/                    # Versão web pública (Vite + React + TS) — ver web/README.md
+├── netlify.toml             # Config de deploy da versão web
 ├── tabela_campo_modelo.xlsx  # Template de entrada de dados de campo
 ├── requirements.txt
 ├── instalar.bat           # Instala dependências e cria atalho na área de trabalho
