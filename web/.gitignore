@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Estado local do Netlify CLI (link do site) — não é segredo, mas é local
+.netlify
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
