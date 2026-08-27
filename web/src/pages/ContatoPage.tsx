@@ -26,7 +26,7 @@ export default function ContatoPage() {
       <div className="card p-5 flex flex-col gap-2">
         <h1 className="text-lg font-semibold">Contato</h1>
         <p className="text-sm" style={{ color: 'var(--cor-texto-suave)' }}>
-          Sou {CONTATO.nome}, engenheiro florestal e autor deste projeto. Ideias, dúvidas sobre
+          Sou {CONTATO.nome}, idealizador e responsável por este projeto. Ideias, dúvidas sobre
           metodologia, bugs, pedidos de funcionalidade — qualquer um dos canais abaixo chega até
           mim.
         </p>
